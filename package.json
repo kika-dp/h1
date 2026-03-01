@@ -1,0 +1,23 @@
+{
+  "name": "ecommerce-auth-system",
+  "version": "1.0.0",
+  "description": "Complete authentication system for React/Node.js/PostgreSQL e-commerce app",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "cd server && npm test",
+    "test:client": "cd client && npm test",
+    "test:e2e": "cd e2e && npm test",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["authentication", "react", "nodejs", "postgresql", "ecommerce"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
