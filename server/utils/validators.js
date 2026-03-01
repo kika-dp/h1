@@ -23,6 +23,10 @@ const registerSchema = Joi.object({
     'any.only': 'Passwords do not match',
     'any.required': 'Password confirmation is required',
   }),
+  terms: Joi.boolean().valid(true).required().messages({
+    'any.only': 'You must accept the terms and conditions',
+    'any.required': 'You must accept the terms and conditions',
+  }),
 });
 
 const loginSchema = Joi.object({
